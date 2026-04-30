@@ -1,16 +1,23 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# 🍃 FreshBite — Food Ordering Web App UI
+FreshBite เป็นโปรเจคเว็บแอปสั่งอาหารออนไลน์ที่ออกแบบและพัฒนาในฝั่ง Frontend เท่านั้น โดยเน้นประสบการณ์ผู้ใช้งานบนมือถือเป็นหลัก พร้อมรองรับหน้าจอ Desktop แบบ Responsive  
+ระบบจำลอง flow การสั่งอาหารตั้งแต่หน้าแรก เลือกเมนู ปรับแต่งออเดอร์ เพิ่มสินค้าลงตะกร้า เลือกวิธีชำระเงิน ไปจนถึงหน้าสถานะคำสั่งซื้อ ทำให้ภาพรวมโปรเจคดูใกล้เคียงเว็บแอปสั่งอาหารจริง  
+## ✨ Feature
+- หน้า Home พร้อม Hero Section และโปรโมชัน
+- หน้าเมนูอาหาร พร้อมค้นหาและหมวดหมู่
+- Modal รายละเอียดเมนู เลือกเนื้อสัตว์/ความเผ็ด/จำนวน
+- ระบบตะกร้าสินค้า
+- หน้า Checkout และสรุปคำสั่งซื้อ
+- เลือกวิธีชำระเงิน เช่น เงินสด, PromptPay, Wallet, Credit Card
+- หน้า QR Payment จำลอง
+- หน้า Order Status แสดงสถานะออเดอร์
+- หน้า Profile และ FreshWallet
+- รองรับ Mobile / Tablet / Desktop
+## 🛠️ Tech Stack
+- React
+- Tailwind CSS
+- Lucide Icons
+- React Router
+- Framer Motion
+- Responsive Design
+## 📌 หมายเหตุ
+โปรเจคนี้เป็น Frontend Prototype สำหรับแสดงแนวคิดการออกแบบ UI/UX และการทำงานของระบบสั่งอาหารออนไลน์ ยังไม่ได้เชื่อมต่อ Backend หรือฐานข้อมูลจริง
